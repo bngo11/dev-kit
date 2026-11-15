@@ -7,12 +7,12 @@ inherit ninja-utils python-any-r1 toolchain-funcs
 
 DESCRIPTION="GN is a meta-build system that generates build files for Ninja"
 HOMEPAGE="https://gn.googlesource.com/"
-SRC_URI="https://direct.funtoo.org/aa/53/9d/aa539d10b4763e3c527a7b91017d116e31370c628c69ff48e130c55d091bbb5a907c94ef092faa858dc9d1c9127ba02cd2df05202d0ad22a4a2ddf1105b15f37 -> gn-0.2619.tar.xz"
+SRC_URI="https://direct.funtoo.org/0d/b3/40/0db34067082e7024e57cb6217f749bc151e0945a9ac9dc36c6f715de57d7b39c6afddab524d75885f90d11ca38a4a2a5a359f25edc0f112c2f35654464e7fc02 -> gn-0.2627.tar.xz"
 
 LICENSE="BSD"
 SLOT="0"
 KEYWORDS="*"
-S="${WORKDIR}/gn-0.2619"
+S="${WORKDIR}/gn-0.2627"
 
 BDEPEND="
 	${PYTHON_DEPS}

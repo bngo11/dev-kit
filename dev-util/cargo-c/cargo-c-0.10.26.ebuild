@@ -35,7 +35,7 @@ https://crates.io/api/v1/crates/block-buffer/0.10.4/download -> block-buffer-0.1
 https://crates.io/api/v1/crates/block-buffer/0.12.1/download -> block-buffer-0.12.1.crate
 https://crates.io/api/v1/crates/block2/0.6.2/download -> block2-0.6.2.crate
 https://crates.io/api/v1/crates/bstr/1.13.1/download -> bstr-1.13.1.crate
-https://crates.io/api/v1/crates/bumpalo/3.20.3/download -> bumpalo-3.20.3.crate
+https://crates.io/api/v1/crates/bumpalo/3.20.4/download -> bumpalo-3.20.4.crate
 https://crates.io/api/v1/crates/byteorder/1.5.0/download -> byteorder-1.5.0.crate
 https://crates.io/api/v1/crates/bytes/1.12.1/download -> bytes-1.12.1.crate
 https://crates.io/api/v1/crates/camino/1.2.6/download -> camino-1.2.6.crate
@@ -49,7 +49,7 @@ https://crates.io/api/v1/crates/cargo-util/0.2.32/download -> cargo-util-0.2.32.
 https://crates.io/api/v1/crates/cargo-util-schemas/0.14.3/download -> cargo-util-schemas-0.14.3.crate
 https://crates.io/api/v1/crates/cargo-util-terminal/0.1.2/download -> cargo-util-terminal-0.1.2.crate
 https://crates.io/api/v1/crates/cbindgen/0.29.4/download -> cbindgen-0.29.4.crate
-https://crates.io/api/v1/crates/cc/1.11.1/download -> cc-1.11.1.crate
+https://crates.io/api/v1/crates/cc/1.11.2/download -> cc-1.11.2.crate
 https://crates.io/api/v1/crates/cfg-if/1.0.5/download -> cfg-if-1.0.5.crate
 https://crates.io/api/v1/crates/cfg_aliases/0.2.2/download -> cfg_aliases-0.2.2.crate
 https://crates.io/api/v1/crates/chacha20/0.10.2/download -> chacha20-0.10.2.crate
@@ -103,7 +103,7 @@ https://crates.io/api/v1/crates/elliptic-curve/0.13.8/download -> elliptic-curve
 https://crates.io/api/v1/crates/encoding_rs/0.8.44/download -> encoding_rs-0.8.44.crate
 https://crates.io/api/v1/crates/equivalent/1.0.3/download -> equivalent-1.0.3.crate
 https://crates.io/api/v1/crates/erased-serde/0.4.11/download -> erased-serde-0.4.11.crate
-https://crates.io/api/v1/crates/errno/0.3.14/download -> errno-0.3.14.crate
+https://crates.io/api/v1/crates/errno/0.3.15/download -> errno-0.3.15.crate
 https://crates.io/api/v1/crates/fallible-iterator/0.3.0/download -> fallible-iterator-0.3.0.crate
 https://crates.io/api/v1/crates/fallible-streaming-iterator/0.1.9/download -> fallible-streaming-iterator-0.1.9.crate
 https://crates.io/api/v1/crates/faster-hex/0.10.1/download -> faster-hex-0.10.1.crate
@@ -220,10 +220,10 @@ https://crates.io/api/v1/crates/is_executable/1.0.6/download -> is_executable-1.
 https://crates.io/api/v1/crates/is_terminal_polyfill/1.70.2/download -> is_terminal_polyfill-1.70.2.crate
 https://crates.io/api/v1/crates/itertools/0.15.0/download -> itertools-0.15.0.crate
 https://crates.io/api/v1/crates/itoa/1.0.19/download -> itoa-1.0.19.crate
-https://crates.io/api/v1/crates/jiff/0.2.43/download -> jiff-0.2.43.crate
-https://crates.io/api/v1/crates/jiff-core/0.1.5/download -> jiff-core-0.1.5.crate
-https://crates.io/api/v1/crates/jiff-static/0.2.43/download -> jiff-static-0.2.43.crate
-https://crates.io/api/v1/crates/jiff-tzdb/0.1.9/download -> jiff-tzdb-0.1.9.crate
+https://crates.io/api/v1/crates/jiff/0.2.45/download -> jiff-0.2.45.crate
+https://crates.io/api/v1/crates/jiff-core/0.1.7/download -> jiff-core-0.1.7.crate
+https://crates.io/api/v1/crates/jiff-static/0.2.45/download -> jiff-static-0.2.45.crate
+https://crates.io/api/v1/crates/jiff-tzdb/0.1.10/download -> jiff-tzdb-0.1.10.crate
 https://crates.io/api/v1/crates/jiff-tzdb-platform/0.1.3/download -> jiff-tzdb-platform-0.1.3.crate
 https://crates.io/api/v1/crates/jobserver/0.1.35/download -> jobserver-0.1.35.crate
 https://crates.io/api/v1/crates/js-sys/0.3.107/download -> js-sys-0.3.107.crate
@@ -231,7 +231,7 @@ https://crates.io/api/v1/crates/kstring/2.0.5/download -> kstring-2.0.5.crate
 https://crates.io/api/v1/crates/lazy_static/1.5.1/download -> lazy_static-1.5.1.crate
 https://crates.io/api/v1/crates/libc/0.2.191/download -> libc-0.2.191.crate
 https://crates.io/api/v1/crates/libgit2-sys/0.18.8+1.9.7/download -> libgit2-sys-0.18.8+1.9.7.crate
-https://crates.io/api/v1/crates/libloading/0.9.0/download -> libloading-0.9.0.crate
+https://crates.io/api/v1/crates/libloading/0.9.1/download -> libloading-0.9.1.crate
 https://crates.io/api/v1/crates/libnghttp2-sys/0.1.13+1.68.1/download -> libnghttp2-sys-0.1.13+1.68.1.crate
 https://crates.io/api/v1/crates/libsqlite3-sys/0.38.2/download -> libsqlite3-sys-0.38.2.crate
 https://crates.io/api/v1/crates/libssh2-sys/0.3.4/download -> libssh2-sys-0.3.4.crate

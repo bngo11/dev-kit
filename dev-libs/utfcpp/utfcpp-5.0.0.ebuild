@@ -6,7 +6,7 @@ inherit cmake
 
 DESCRIPTION="UTF-8 C++ library"
 HOMEPAGE="https://github.com/nemtrif/utfcpp"
-SRC_URI="https://github.com/nemtrif/utfcpp/tarball/3d1ff6dbf54e471c846dff55dda6c8ee10c0ee5c -> utfcpp-4.2.1-3d1ff6d.tar.gz"
+SRC_URI="https://github.com/nemtrif/utfcpp/tarball/3218d78a228e45b362d5b499d8dc9f60e6ce2e59 -> utfcpp-5.0.0-3218d78.tar.gz"
 
 LICENSE="Boost-1.0"
 SLOT="0"
