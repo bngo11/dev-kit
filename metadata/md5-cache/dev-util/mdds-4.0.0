@@ -1,0 +1,14 @@
+BDEPEND=doc? ( app-doc/doxygen dev-python/sphinx ) valgrind? ( dev-util/valgrind ) >=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=compile configure prepare test
+DEPEND=dev-libs/boost:=
+DESCRIPTION=A collection of multi-dimensional data structure and indexing algorithm
+EAPI=7
+HOMEPAGE=https://gitlab.com/mdds/mdds
+IUSE=doc valgrind
+KEYWORDS=*
+LICENSE=MIT
+RDEPEND=dev-libs/boost:=
+SLOT=4.0/4.0.0
+SRC_URI=https://github.com/kohei-us/mdds/tarball/dfb6f05b8c27fb2decf056c6128c168231c95b11 -> mdds-4.0.0-dfb6f05.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
+_md5_=c11f7e21a8ee8edcad859a4549dcca9f

@@ -1,0 +1,13 @@
+BDEPEND=>=dev-lang/go-1.12 app-arch/unzip
+DEFINED_PHASES=compile install postinst prepare unpack
+DESCRIPTION=GitHub CLI
+EAPI=7
+HOMEPAGE=https://github.com/cli/cli
+KEYWORDS=*
+LICENSE=MIT Apache-2.0 BSD BSD-2 MPL-2.0
+RDEPEND=>=dev-vcs/git-1.7.3
+RESTRICT=strip test
+SLOT=0
+SRC_URI=https://github.com/cli/cli/tarball/e1219499a578b69e3437adaa31cd60614e23c802 -> cli-2.105.0-e121949.tar.gz https://direct.funtoo.org/ee/d4/26/eed426d72c9e36fa8a940099fe265cd79a78310b8024c65913740149488037aebfec0a035e848ad9dd1a1bfcc8ec14242f8a757ef24c2271d9b460bc2e77ddb1 -> github-cli-2.105.0-funtoo-go-bundle-0e47008b18f1eeb334ab9883efdb2aafbcf2adf4716704c24cc72db37031cbc82e7fb63c5749e71655f0e340f1e8d0a041e0bc7483062f43695d8b4f1a6fc334.tar.gz
+_eclasses_=bash-completion-r1	47a7402d95930413ce25ba8d857339bb	go-module	cb10a443c46556a15ed035d7a99128e8	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	24921b57d6561d87cbef4916a296ada4	xdg-utils	14d00d009167652b1fa363e55effe213
+_md5_=486e8bd9d74be7c44fdbf7ccbb37adc4
