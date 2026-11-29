@@ -7,7 +7,7 @@ inherit bash-completion-r1 eutils toolchain-funcs
 DESCRIPTION="unix-like reverse engineering framework and commandline tools"
 HOMEPAGE="http://www.radare.org"
 SRC_URI=" 
-	test? ( https://github.com/radareorg/radare2-testbins/tarball/ff07314f5c8bc36c5b0d96c57d8750f1a2d6e5be -> radare2-testbins-20261129-ff07314.tar.gz )
+	test? ( https://github.com/radareorg/radare2-testbins/tarball/d089bd5217ff5df0596170b0e1f1546d946d1d7b -> radare2-testbins-20261129-d089bd5.tar.gz )
 	https://github.com/radareorg/radare2/tarball/06a7c9d35468676cc3fe6ea299885cf53aa8ad9b -> radare2-6.2.6-06a7c9d.tar.gz
 	https://github.com/radareorg/vector35-arch-arm64/tarball/c9e7242972837ac11fc94db05fabcb801a8269c9 -> radare2-vector35-arch-arm64-20220609-c9e7242.tar.gz
 	https://github.com/radareorg/vector35-arch-armv7/tarball/f270a6cc99644cb8e76055b6fa632b25abd26024 -> radare2-vector35-arch-armv7-20230120-f270a6c.tar.gz"
