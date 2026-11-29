@@ -1,0 +1,13 @@
+BDEPEND=>=dev-lang/go-1.12 app-arch/unzip
+DEFINED_PHASES=compile install postinst prepare unpack
+DESCRIPTION=Run your GitHub Actions locally
+EAPI=7
+HOMEPAGE=https://github.com/nektos/act
+KEYWORDS=*
+LICENSE=MIT
+RDEPEND=app-emulation/docker
+RESTRICT=strip
+SLOT=0
+SRC_URI=https://github.com/nektos/act/tarball/2c5458f5065a9dd33445beb465f209c3bf4e4dbb -> act-0.2.99-2c5458f.tar.gz https://direct.funtoo.org/e0/29/b4/e029b459db09a4c2ceecfc5d5154b1fcbb4799cfd32996e08927e98c20acd04f14b13c0b759175232b3e41ea58f04a595e1e7d0695cdc2d15f4fe51838eaf640 -> act-0.2.99-funtoo-go-bundle-61d426d58fefcaac11247061a5eec656a6f31539ec41bcaa15e7946fe88deab9afd0c6a9599325c41e7b9aa11f92030d9884b0fc0f59e436149f00169033f38e.tar.gz
+_eclasses_=go-module	cb10a443c46556a15ed035d7a99128e8	xdg-utils	14d00d009167652b1fa363e55effe213
+_md5_=3f19c1d6d6698f9ab7182281612ee324

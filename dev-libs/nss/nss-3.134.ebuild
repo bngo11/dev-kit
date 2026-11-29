@@ -297,7 +297,6 @@ src_install() {
 			pp
 			rsaperf
 			selfserv
-			signtool
 			signver
 			ssltap
 			strsclnt
