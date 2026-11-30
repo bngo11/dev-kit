@@ -73,7 +73,7 @@ src_install() {
 		python_foreach_impl python_newexe vendor/mkbootimg/repack_bootimg.py repack_bootimg
 	fi
 	docinto adb
-	dodoc vendor/adb/*.{txt,TXT}
+	doman vendor/adb/docs/user/adb.1
 	docinto fastboot
 	dodoc vendor/core/fastboot/README.md
 }
