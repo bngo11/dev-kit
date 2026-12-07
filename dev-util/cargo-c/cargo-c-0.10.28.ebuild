@@ -31,7 +31,7 @@ https://crates.io/api/v1/crates/bitflags/2.13.2/download -> bitflags-2.13.2.crat
 https://crates.io/api/v1/crates/bitmaps/2.1.0/download -> bitmaps-2.1.0.crate
 https://crates.io/api/v1/crates/blake3/1.8.9/download -> blake3-1.8.9.crate
 https://crates.io/api/v1/crates/block-buffer/0.10.4/download -> block-buffer-0.10.4.crate
-https://crates.io/api/v1/crates/block-buffer/0.12.1/download -> block-buffer-0.12.1.crate
+https://crates.io/api/v1/crates/block-buffer/0.12.2/download -> block-buffer-0.12.2.crate
 https://crates.io/api/v1/crates/block2/0.6.2/download -> block2-0.6.2.crate
 https://crates.io/api/v1/crates/bstr/1.14.0/download -> bstr-1.14.0.crate
 https://crates.io/api/v1/crates/bumpalo/3.20.4/download -> bumpalo-3.20.4.crate
@@ -77,7 +77,7 @@ https://crates.io/api/v1/crates/crossbeam-epoch/0.9.21/download -> crossbeam-epo
 https://crates.io/api/v1/crates/crossbeam-utils/0.8.23/download -> crossbeam-utils-0.8.23.crate
 https://crates.io/api/v1/crates/crypto-common/0.1.7/download -> crypto-common-0.1.7.crate
 https://crates.io/api/v1/crates/crypto-common/0.2.2/download -> crypto-common-0.2.2.crate
-https://crates.io/api/v1/crates/ctutils/0.4.8/download -> ctutils-0.4.8.crate
+https://crates.io/api/v1/crates/ctutils/0.4.9/download -> ctutils-0.4.9.crate
 https://crates.io/api/v1/crates/curl/0.4.51/download -> curl-0.4.51.crate
 https://crates.io/api/v1/crates/curl-sys/0.4.91+curl-8.22.0/download -> curl-sys-0.4.91+curl-8.22.0.crate
 https://crates.io/api/v1/crates/dashmap/6.2.1/download -> dashmap-6.2.1.crate
@@ -119,9 +119,9 @@ https://crates.io/api/v1/crates/futures-task/0.3.34/download -> futures-task-0.3
 https://crates.io/api/v1/crates/futures-timer/3.0.4/download -> futures-timer-3.0.4.crate
 https://crates.io/api/v1/crates/futures-util/0.3.34/download -> futures-util-0.3.34.crate
 https://crates.io/api/v1/crates/generic-array/0.14.7/download -> generic-array-0.14.7.crate
-https://crates.io/api/v1/crates/getrandom/0.4.3/download -> getrandom-0.4.3.crate
+https://crates.io/api/v1/crates/getrandom/0.4.4/download -> getrandom-0.4.4.crate
 https://crates.io/api/v1/crates/git2/0.21.0/download -> git2-0.21.0.crate
-https://crates.io/api/v1/crates/git2-curl/0.22.0/download -> git2-curl-0.22.0.crate
+https://crates.io/api/v1/crates/git2-curl/0.22.1/download -> git2-curl-0.22.1.crate
 https://crates.io/api/v1/crates/gix/0.85.0/download -> gix-0.85.0.crate
 https://crates.io/api/v1/crates/gix-actor/0.41.2/download -> gix-actor-0.41.2.crate
 https://crates.io/api/v1/crates/gix-attributes/0.33.2/download -> gix-attributes-0.33.2.crate
@@ -280,7 +280,7 @@ https://crates.io/api/v1/crates/powerfmt/0.2.1/download -> powerfmt-0.2.1.crate
 https://crates.io/api/v1/crates/proc-macro2/1.0.107/download -> proc-macro2-1.0.107.crate
 https://crates.io/api/v1/crates/prodash/31.0.1/download -> prodash-31.0.1.crate
 https://crates.io/api/v1/crates/quote/1.0.47/download -> quote-1.0.47.crate
-https://crates.io/api/v1/crates/r-efi/6.0.0/download -> r-efi-6.0.0.crate
+https://crates.io/api/v1/crates/r-efi/7.2.0/download -> r-efi-7.2.0.crate
 https://crates.io/api/v1/crates/rand/0.10.4/download -> rand-0.10.4.crate
 https://crates.io/api/v1/crates/rand_core/0.6.4/download -> rand_core-0.6.4.crate
 https://crates.io/api/v1/crates/rand_core/0.10.1/download -> rand_core-0.10.1.crate
@@ -308,7 +308,7 @@ https://crates.io/api/v1/crates/serde-value/0.7.0/download -> serde-value-0.7.0.
 https://crates.io/api/v1/crates/serde_core/1.0.229/download -> serde_core-1.0.229.crate
 https://crates.io/api/v1/crates/serde_derive/1.0.229/download -> serde_derive-1.0.229.crate
 https://crates.io/api/v1/crates/serde_ignored/0.1.14/download -> serde_ignored-0.1.14.crate
-https://crates.io/api/v1/crates/serde_json/1.0.154/download -> serde_json-1.0.154.crate
+https://crates.io/api/v1/crates/serde_json/1.0.157/download -> serde_json-1.0.157.crate
 https://crates.io/api/v1/crates/serde_spanned/1.1.3/download -> serde_spanned-1.1.3.crate
 https://crates.io/api/v1/crates/sha1/0.10.7/download -> sha1-0.10.7.crate
 https://crates.io/api/v1/crates/sha1/0.11.0/download -> sha1-0.11.0.crate

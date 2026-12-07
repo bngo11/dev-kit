@@ -6,8 +6,8 @@ inherit cargo
 
 DESCRIPTION="A Rust compiler front-end for IDEs"
 HOMEPAGE="https://rust-analyzer.github.io/ https://github.com/rust-lang/rust-analyzer"
-SRC_URI="https://github.com/rust-lang/rust-analyzer/tarball/ba291236b586462d48adc87b4744e1499f68212b -> rust-analyzer-20261130-ba29123.tar.gz
-https://direct.funtoo.org/94/7d/8a/947d8a025c070f7ece8857b576509b98fe7169250887145f153feeaad03db634aa13facefb988c0d39f56fd0e0119ce4e965de2d6419f0aacc691d50350029f6 -> rust-analyzer-20261130-funtoo-crates-bundle-b341ee87acb2c676cd02f75d68e343c26b53187b559e2882024e6b8ebf37dd342ab89b99e4546ea1018f21da8fb5165fcef94fa5a861fb5170d41d13e0e2121e.tar.gz"
+SRC_URI="https://github.com/rust-lang/rust-analyzer/tarball/ab4c80c6aaef780c7f046b53bf5ecb54be4715ea -> rust-analyzer-20261207-ab4c80c.tar.gz
+https://direct.funtoo.org/ac/11/e0/ac11e0c62f283227590ec623e377e9f1656677905f229d94c0c17a8d086dec25b13a91a7a16b05e1183317d70be5fa5a3b3b93d8a593b995e5703b25542081fc -> rust-analyzer-20261207-funtoo-crates-bundle-16267cd79f1db6d791436e3f895c15296c06f4ebe5abe707906a03a18815167a2ea9e1198e461bf9d59a903676293a06b0acc4a56b0405b11fd1305ee5701d81.tar.gz"
 
 LICENSE="Apache-2.0 Boost-1.0 BSD BSD-2 CC0-1.0 ISC LGPL-3+ MIT Apache-2.0 Unlicense ZLIB"
 SLOT="0"
