@@ -180,7 +180,7 @@ https://crates.io/api/v1/crates/hash32/0.3.1/download -> hash32-0.3.1.crate
 https://crates.io/api/v1/crates/hashbrown/0.14.5/download -> hashbrown-0.14.5.crate
 https://crates.io/api/v1/crates/hashbrown/0.16.1/download -> hashbrown-0.16.1.crate
 https://crates.io/api/v1/crates/hashbrown/0.17.2/download -> hashbrown-0.17.2.crate
-https://crates.io/api/v1/crates/hashlink/0.12.2/download -> hashlink-0.12.2.crate
+https://crates.io/api/v1/crates/hashlink/0.12.3/download -> hashlink-0.12.3.crate
 https://crates.io/api/v1/crates/heapless/0.8.0/download -> heapless-0.8.0.crate
 https://crates.io/api/v1/crates/heck/0.5.0/download -> heck-0.5.0.crate
 https://crates.io/api/v1/crates/hex/0.4.3/download -> hex-0.4.3.crate
@@ -256,7 +256,7 @@ https://crates.io/api/v1/crates/objc2-quartz-core/0.3.2/download -> objc2-quartz
 https://crates.io/api/v1/crates/objc2-ui-kit/0.3.2/download -> objc2-ui-kit-0.3.2.crate
 https://crates.io/api/v1/crates/objc2-user-notifications/0.3.2/download -> objc2-user-notifications-0.3.2.crate
 https://crates.io/api/v1/crates/object/0.39.1/download -> object-0.39.1.crate
-https://crates.io/api/v1/crates/object/0.41.0/download -> object-0.41.0.crate
+https://crates.io/api/v1/crates/object/0.41.1/download -> object-0.41.1.crate
 https://crates.io/api/v1/crates/once_cell/1.21.4/download -> once_cell-1.21.4.crate
 https://crates.io/api/v1/crates/once_cell_polyfill/1.70.2/download -> once_cell_polyfill-1.70.2.crate
 https://crates.io/api/v1/crates/opener/0.8.5/download -> opener-0.8.5.crate
@@ -281,7 +281,7 @@ https://crates.io/api/v1/crates/proc-macro2/1.0.107/download -> proc-macro2-1.0.
 https://crates.io/api/v1/crates/prodash/31.0.1/download -> prodash-31.0.1.crate
 https://crates.io/api/v1/crates/quote/1.0.47/download -> quote-1.0.47.crate
 https://crates.io/api/v1/crates/r-efi/7.2.0/download -> r-efi-7.2.0.crate
-https://crates.io/api/v1/crates/rand/0.10.4/download -> rand-0.10.4.crate
+https://crates.io/api/v1/crates/rand/0.10.5/download -> rand-0.10.5.crate
 https://crates.io/api/v1/crates/rand_core/0.6.4/download -> rand_core-0.6.4.crate
 https://crates.io/api/v1/crates/rand_core/0.10.1/download -> rand_core-0.10.1.crate
 https://crates.io/api/v1/crates/rand_xoshiro/0.6.0/download -> rand_xoshiro-0.6.0.crate
@@ -297,16 +297,16 @@ https://crates.io/api/v1/crates/rustfix/0.9.8/download -> rustfix-0.9.8.crate
 https://crates.io/api/v1/crates/rustix/1.1.6/download -> rustix-1.1.6.crate
 https://crates.io/api/v1/crates/rustversion/1.0.23/download -> rustversion-1.0.23.crate
 https://crates.io/api/v1/crates/same-file/1.0.6/download -> same-file-1.0.6.crate
-https://crates.io/api/v1/crates/schannel/0.1.30/download -> schannel-0.1.30.crate
+https://crates.io/api/v1/crates/schannel/0.1.31/download -> schannel-0.1.31.crate
 https://crates.io/api/v1/crates/scopeguard/1.2.0/download -> scopeguard-1.2.0.crate
 https://crates.io/api/v1/crates/security-framework/3.7.0/download -> security-framework-3.7.0.crate
 https://crates.io/api/v1/crates/security-framework-sys/2.17.0/download -> security-framework-sys-2.17.0.crate
 https://crates.io/api/v1/crates/semver/1.0.28/download -> semver-1.0.28.crate
-https://crates.io/api/v1/crates/serde/1.0.229/download -> serde-1.0.229.crate
+https://crates.io/api/v1/crates/serde/1.0.230/download -> serde-1.0.230.crate
 https://crates.io/api/v1/crates/serde-untagged/0.1.9/download -> serde-untagged-0.1.9.crate
 https://crates.io/api/v1/crates/serde-value/0.7.0/download -> serde-value-0.7.0.crate
-https://crates.io/api/v1/crates/serde_core/1.0.229/download -> serde_core-1.0.229.crate
-https://crates.io/api/v1/crates/serde_derive/1.0.229/download -> serde_derive-1.0.229.crate
+https://crates.io/api/v1/crates/serde_core/1.0.230/download -> serde_core-1.0.230.crate
+https://crates.io/api/v1/crates/serde_derive/1.0.230/download -> serde_derive-1.0.230.crate
 https://crates.io/api/v1/crates/serde_ignored/0.1.14/download -> serde_ignored-0.1.14.crate
 https://crates.io/api/v1/crates/serde_json/1.0.157/download -> serde_json-1.0.157.crate
 https://crates.io/api/v1/crates/serde_spanned/1.1.3/download -> serde_spanned-1.1.3.crate

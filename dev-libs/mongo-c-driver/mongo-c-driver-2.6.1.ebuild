@@ -6,7 +6,7 @@ inherit cmake
 
 DESCRIPTION="Client library written in C for MongoDB"
 HOMEPAGE="https://github.com/mongodb/mongo-c-driver"
-SRC_URI="https://github.com/mongodb/mongo-c-driver/tarball/079fa7fdb4a7d4be0f23f6af12281e766aee9b6b -> mongo-c-driver-2.6.0-079fa7f.tar.gz"
+SRC_URI="https://github.com/mongodb/mongo-c-driver/tarball/16cdc32d66e20cf23b31e03130a27a736ffae7d8 -> mongo-c-driver-2.6.1-16cdc32.tar.gz"
 
 LICENSE="Apache-2.0"
 SLOT="0"

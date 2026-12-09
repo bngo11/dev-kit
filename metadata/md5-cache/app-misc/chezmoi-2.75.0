@@ -1,0 +1,13 @@
+BDEPEND=>=dev-lang/go-1.17 >=dev-lang/go-1.12 app-arch/unzip
+DEFINED_PHASES=compile install postinst prepare unpack
+DESCRIPTION=Manage your dotfiles across multiple diverse machines, securely.
+EAPI=7
+HOMEPAGE=https://github.com/twpayne/chezmoi
+KEYWORDS=*
+LICENSE=MIT
+RDEPEND=>=dev-vcs/git-1.7.3
+RESTRICT=strip
+SLOT=0
+SRC_URI=https://github.com/twpayne/chezmoi/tarball/2db10fbbe519c47a6dededc29389ab90549dc44f -> chezmoi-2.75.0-2db10fb.tar.gz https://direct.funtoo.org/ab/ea/54/abea54f2d0711eb823414b8cc01517a712f922f3ce3ae445e11ae2783b9e8662db1aafbaef47b062becd595416992928a19bcf3fe03948c23f0f67773d56e91b -> chezmoi-2.75.0-funtoo-go-bundle-a1b721ee8f8409f2624025957218cde09d8c5fc923ab7228eb9b8b0ad3e859191fe5f31c69fc6abd961fcbb36ef186d56464645b91ec369c1422b7640234d320.tar.gz
+_eclasses_=go-module	cb10a443c46556a15ed035d7a99128e8	xdg-utils	14d00d009167652b1fa363e55effe213
+_md5_=f484da84e1e679aca04cfb5159cfee41
