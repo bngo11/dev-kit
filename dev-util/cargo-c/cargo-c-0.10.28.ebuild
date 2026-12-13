@@ -48,7 +48,7 @@ https://crates.io/api/v1/crates/cargo-util/0.2.33/download -> cargo-util-0.2.33.
 https://crates.io/api/v1/crates/cargo-util-schemas/0.15.0/download -> cargo-util-schemas-0.15.0.crate
 https://crates.io/api/v1/crates/cargo-util-terminal/0.1.3/download -> cargo-util-terminal-0.1.3.crate
 https://crates.io/api/v1/crates/cbindgen/0.29.4/download -> cbindgen-0.29.4.crate
-https://crates.io/api/v1/crates/cc/1.13.0/download -> cc-1.13.0.crate
+https://crates.io/api/v1/crates/cc/1.14.0/download -> cc-1.14.0.crate
 https://crates.io/api/v1/crates/cfg-if/1.0.5/download -> cfg-if-1.0.5.crate
 https://crates.io/api/v1/crates/cfg_aliases/0.2.2/download -> cfg_aliases-0.2.2.crate
 https://crates.io/api/v1/crates/chacha20/0.10.2/download -> chacha20-0.10.2.crate
@@ -68,7 +68,7 @@ https://crates.io/api/v1/crates/core-foundation/0.10.1/download -> core-foundati
 https://crates.io/api/v1/crates/core-foundation-sys/0.8.7/download -> core-foundation-sys-0.8.7.crate
 https://crates.io/api/v1/crates/core_detect/1.0.0/download -> core_detect-1.0.0.crate
 https://crates.io/api/v1/crates/cpufeatures/0.2.17/download -> cpufeatures-0.2.17.crate
-https://crates.io/api/v1/crates/cpufeatures/0.3.1/download -> cpufeatures-0.3.1.crate
+https://crates.io/api/v1/crates/cpufeatures/0.3.2/download -> cpufeatures-0.3.2.crate
 https://crates.io/api/v1/crates/crates-io/0.41.3/download -> crates-io-0.41.3.crate
 https://crates.io/api/v1/crates/crc32fast/1.5.6/download -> crc32fast-1.5.6.crate
 https://crates.io/api/v1/crates/crossbeam-channel/0.5.17/download -> crossbeam-channel-0.5.17.crate
@@ -101,7 +101,7 @@ https://crates.io/api/v1/crates/fallible-streaming-iterator/0.1.9/download -> fa
 https://crates.io/api/v1/crates/faster-hex/0.10.1/download -> faster-hex-0.10.1.crate
 https://crates.io/api/v1/crates/fastrand/2.5.0/download -> fastrand-2.5.0.crate
 https://crates.io/api/v1/crates/filetime/0.2.30/download -> filetime-0.2.30.crate
-https://crates.io/api/v1/crates/find-msvc-tools/0.1.17/download -> find-msvc-tools-0.1.17.crate
+https://crates.io/api/v1/crates/find-msvc-tools/0.1.18/download -> find-msvc-tools-0.1.18.crate
 https://crates.io/api/v1/crates/flate2/1.1.11/download -> flate2-1.1.11.crate
 https://crates.io/api/v1/crates/fnv/1.0.7/download -> fnv-1.0.7.crate
 https://crates.io/api/v1/crates/foldhash/0.2.0/download -> foldhash-0.2.0.crate
@@ -188,7 +188,7 @@ https://crates.io/api/v1/crates/hmac/0.13.0/download -> hmac-0.13.0.crate
 https://crates.io/api/v1/crates/home/0.5.12/download -> home-0.5.12.crate
 https://crates.io/api/v1/crates/http/1.6.0/download -> http-1.6.0.crate
 https://crates.io/api/v1/crates/http-auth/0.1.10/download -> http-auth-0.1.10.crate
-https://crates.io/api/v1/crates/hybrid-array/0.4.15/download -> hybrid-array-0.4.15.crate
+https://crates.io/api/v1/crates/hybrid-array/0.4.16/download -> hybrid-array-0.4.16.crate
 https://crates.io/api/v1/crates/icu_collections/2.4.0/download -> icu_collections-2.4.0.crate
 https://crates.io/api/v1/crates/icu_locale_core/2.4.0/download -> icu_locale_core-2.4.0.crate
 https://crates.io/api/v1/crates/icu_normalizer/2.4.0/download -> icu_normalizer-2.4.0.crate
@@ -201,7 +201,7 @@ https://crates.io/api/v1/crates/idna_adapter/1.2.2/download -> idna_adapter-1.2.
 https://crates.io/api/v1/crates/ignore/0.4.35/download -> ignore-0.4.35.crate
 https://crates.io/api/v1/crates/im-rc/15.1.0/download -> im-rc-15.1.0.crate
 https://crates.io/api/v1/crates/implib/0.6.0/download -> implib-0.6.0.crate
-https://crates.io/api/v1/crates/indexmap/2.14.2/download -> indexmap-2.14.2.crate
+https://crates.io/api/v1/crates/indexmap/2.15.0/download -> indexmap-2.15.0.crate
 https://crates.io/api/v1/crates/is_executable/1.0.6/download -> is_executable-1.0.6.crate
 https://crates.io/api/v1/crates/is_terminal_polyfill/1.70.2/download -> is_terminal_polyfill-1.70.2.crate
 https://crates.io/api/v1/crates/itertools/0.15.0/download -> itertools-0.15.0.crate
@@ -261,7 +261,7 @@ https://crates.io/api/v1/crates/once_cell/1.21.4/download -> once_cell-1.21.4.cr
 https://crates.io/api/v1/crates/once_cell_polyfill/1.70.2/download -> once_cell_polyfill-1.70.2.crate
 https://crates.io/api/v1/crates/opener/0.8.5/download -> opener-0.8.5.crate
 https://crates.io/api/v1/crates/openssl/0.10.82/download -> openssl-0.10.82.crate
-https://crates.io/api/v1/crates/openssl-macros/0.1.1/download -> openssl-macros-0.1.1.crate
+https://crates.io/api/v1/crates/openssl-macros/0.1.2/download -> openssl-macros-0.1.2.crate
 https://crates.io/api/v1/crates/openssl-probe/0.1.6/download -> openssl-probe-0.1.6.crate
 https://crates.io/api/v1/crates/openssl-src/300.6.1+3.6.3/download -> openssl-src-300.6.1+3.6.3.crate
 https://crates.io/api/v1/crates/openssl-sys/0.9.118/download -> openssl-sys-0.9.118.crate
@@ -322,7 +322,7 @@ https://crates.io/api/v1/crates/simdutf8/0.1.5/download -> simdutf8-0.1.5.crate
 https://crates.io/api/v1/crates/sized-chunks/0.6.5/download -> sized-chunks-0.6.5.crate
 https://crates.io/api/v1/crates/slab/0.4.12/download -> slab-0.4.12.crate
 https://crates.io/api/v1/crates/smallvec/1.16.6/download -> smallvec-1.16.6.crate
-https://crates.io/api/v1/crates/socket2/0.6.5/download -> socket2-0.6.5.crate
+https://crates.io/api/v1/crates/socket2/0.6.7/download -> socket2-0.6.7.crate
 https://crates.io/api/v1/crates/sqlite-wasm-rs/0.5.5/download -> sqlite-wasm-rs-0.5.5.crate
 https://crates.io/api/v1/crates/stable_deref_trait/1.2.1/download -> stable_deref_trait-1.2.1.crate
 https://crates.io/api/v1/crates/static_assertions/1.1.0/download -> static_assertions-1.1.0.crate
@@ -351,9 +351,9 @@ https://crates.io/api/v1/crates/toml_edit/0.25.21+spec-1.1.0/download -> toml_ed
 https://crates.io/api/v1/crates/toml_parser/1.1.7+spec-1.1.0/download -> toml_parser-1.1.7+spec-1.1.0.crate
 https://crates.io/api/v1/crates/toml_writer/1.2.0+spec-1.1.0/download -> toml_writer-1.2.0+spec-1.1.0.crate
 https://crates.io/api/v1/crates/tracing/0.1.44/download -> tracing-0.1.44.crate
-https://crates.io/api/v1/crates/tracing-attributes/0.1.31/download -> tracing-attributes-0.1.31.crate
+https://crates.io/api/v1/crates/tracing-attributes/0.1.32/download -> tracing-attributes-0.1.32.crate
 https://crates.io/api/v1/crates/tracing-chrome/0.7.2/download -> tracing-chrome-0.7.2.crate
-https://crates.io/api/v1/crates/tracing-core/0.1.36/download -> tracing-core-0.1.36.crate
+https://crates.io/api/v1/crates/tracing-core/0.1.37/download -> tracing-core-0.1.37.crate
 https://crates.io/api/v1/crates/tracing-log/0.2.0/download -> tracing-log-0.2.0.crate
 https://crates.io/api/v1/crates/tracing-subscriber/0.3.23/download -> tracing-subscriber-0.3.23.crate
 https://crates.io/api/v1/crates/typeid/1.0.3/download -> typeid-1.0.3.crate

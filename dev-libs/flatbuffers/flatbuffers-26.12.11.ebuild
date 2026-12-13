@@ -6,7 +6,7 @@ inherit cmake
 
 DESCRIPTION="Memory efficient serialization library"
 HOMEPAGE="https://google.github.io/flatbuffers/"
-SRC_URI="https://github.com/google/flatbuffers/archive/v25.12.19.tar.gz -> flatbuffers-25.12.19.tar.gz"
+SRC_URI="https://github.com/google/flatbuffers/archive/v26.12.11.tar.gz -> flatbuffers-26.12.11.tar.gz"
 
 LICENSE="Apache-2.0"
 # From 1.2.0->2.0.0, incremented SONAME, although the interface didn't actually change.

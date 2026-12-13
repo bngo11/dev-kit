@@ -542,8 +542,8 @@ EGO_SUM=(
 	"go.yaml.in/yaml/v3 v3.0.5/go.mod"
 	"golang.org/x/crypto v0.0.0-20190308221718-c2843e01d9a2/go.mod"
 	"golang.org/x/crypto v0.0.0-20210921155107-089bfa567519/go.mod"
-	"golang.org/x/crypto v0.59.0"
-	"golang.org/x/crypto v0.59.0/go.mod"
+	"golang.org/x/crypto v0.60.0"
+	"golang.org/x/crypto v0.60.0/go.mod"
 	"golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e"
 	"golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e/go.mod"
 	"golang.org/x/mod v0.6.0-dev.0.20220419223038-86c51ed26bb4/go.mod"
@@ -552,8 +552,8 @@ EGO_SUM=(
 	"golang.org/x/net v0.0.0-20190620200207-3b0461eec859/go.mod"
 	"golang.org/x/net v0.0.0-20210226172049-e18ecbb05110/go.mod"
 	"golang.org/x/net v0.0.0-20220722155237-a158d28d115b/go.mod"
-	"golang.org/x/net v0.62.0"
-	"golang.org/x/net v0.62.0/go.mod"
+	"golang.org/x/net v0.63.0"
+	"golang.org/x/net v0.63.0/go.mod"
 	"golang.org/x/oauth2 v0.37.0"
 	"golang.org/x/oauth2 v0.37.0/go.mod"
 	"golang.org/x/sync v0.0.0-20190423024810-112230192c58/go.mod"
@@ -567,8 +567,8 @@ EGO_SUM=(
 	"golang.org/x/sys v0.0.0-20210831042530-f4d43177bf5e/go.mod"
 	"golang.org/x/sys v0.0.0-20220520151302-bc2c85ada10a/go.mod"
 	"golang.org/x/sys v0.0.0-20220722155257-8c9f86f7a55f/go.mod"
-	"golang.org/x/sys v0.50.0"
-	"golang.org/x/sys v0.50.0/go.mod"
+	"golang.org/x/sys v0.51.0"
+	"golang.org/x/sys v0.51.0/go.mod"
 	"golang.org/x/term v0.0.0-20201126162022-7de9c90e9dd1/go.mod"
 	"golang.org/x/term v0.0.0-20210927222741-03fcf44c2211/go.mod"
 	"golang.org/x/term v0.48.0"
@@ -623,8 +623,8 @@ go-module_set_globals
 
 DESCRIPTION="GitHub CLI"
 HOMEPAGE="https://github.com/cli/cli"
-SRC_URI="https://github.com/cli/cli/tarball/9171e63e7e6028db976bd064d9f65ce62c93d2ff -> cli-2.106.1-9171e63.tar.gz
-https://direct.funtoo.org/85/e6/f9/85e6f9c704ad1c20a2d236d4798aefb3533822b34892b463f90d7d9addb227fecc040f9415db27b06b00304a9fad6b89c350895e52a54294c6e9075a9cb9c3d0 -> github-cli-2.106.1-funtoo-go-bundle-d8f218a6408746fbbceb57df198ecad436a1d478a9b6e9efaf311e1dd9593dbc42d5d91f7f76b779d04f9066ba8146efd4bba761ba82a0976aab01a40b55346f.tar.gz"
+SRC_URI="https://github.com/cli/cli/tarball/402901daf95f1035868ff9b3ca73ed4e5a9c9e5c -> cli-2.107.0-402901d.tar.gz
+https://direct.funtoo.org/c0/c5/f4/c0c5f4b671243863cc5e5f4a3dc4fe55c6eef2f18b820d85214d9efff130013f85d7844f6e968095b7c20ea08ce9e5bd312a90d9adca37003000991816b3400b -> github-cli-2.107.0-funtoo-go-bundle-8b3fb7e493749a8ec8b11ecaa0b4f7fdeb25274892624cf1a7464ff224e73d997313d00dd638b226b7699d414c6578894f8e7bb879d79adf969e2bdf29890aae.tar.gz"
 KEYWORDS="*"
 LICENSE="MIT Apache-2.0 BSD BSD-2 MPL-2.0"
 SLOT="0"
@@ -636,7 +636,7 @@ post_src_unpack() {
 }
 
 src_compile() {
-	export GH_VERSION="v2.106.1"
+	export GH_VERSION="v2.107.0"
 	# Go LDFLAGS are not the same as GCC/Binutils LDFLAGS
 	unset LDFLAGS
 	# Once we set up cross compiling, this line will need to be adjusted
