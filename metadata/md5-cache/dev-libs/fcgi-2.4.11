@@ -1,0 +1,12 @@
+BDEPEND=>=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=install prepare
+DESCRIPTION=FastCGI Developer's Kit
+EAPI=7
+HOMEPAGE=http://www.fastcgi.com/
+IUSE=html
+KEYWORDS=*
+LICENSE=FastCGI
+SLOT=0
+SRC_URI=https://github.com/FastCGI-Archives/fcgi2/tarball/a4cf5424e9b27e61050f87a7871774ae6f115c1a -> fcgi2-2.4.11-a4cf542.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
+_md5_=204d3e9bc3c5d93876d20c5b307df486
