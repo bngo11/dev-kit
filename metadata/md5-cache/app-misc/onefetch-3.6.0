@@ -1,0 +1,12 @@
+BDEPEND=virtual/rust >=virtual/rust-1.37.0
+DEFINED_PHASES=compile configure install test unpack
+DESCRIPTION=Command-line Git information tool
+EAPI=7
+HOMEPAGE=https://github.com/o2sh/onefetch
+IUSE=debug
+KEYWORDS=*
+LICENSE=MIT
+SLOT=0
+SRC_URI=https://github.com/o2sh/onefetch/tarball/89b622d3d5c777a16d1344f92198f09984d217ca -> onefetch-3.6.0-89b622d.tar.gz https://direct.funtoo.org/b3/3c/92/b33c92e11ed694005675e4dd2e70a3399c043e86ba03520d9e9e6784c836100dcb40984b276193dac898b6b9a6ef170caac2207acfd3dcf9ec72ccdfb4b296c6 -> onefetch-3.6.0-funtoo-crates-bundle-a452240a122969641864ea602157bcd034d6f4429a26148f5fe5fb55d1f544a351f6400f69051e04d0a037ac53beb0459ba259c1a0fe209fa41896ac6ac0652f.tar.gz
+_eclasses_=cargo	a3e90d3e6ca8541d967cff212149cffc	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
+_md5_=131371dee1b980be2252cdbeeacf79d5

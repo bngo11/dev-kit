@@ -4,9 +4,9 @@ EAPI=7
 
 inherit autotools
 
-DESCRIPTION="C/C++ routines for fast arithmetic in GF(2)[x]"
-HOMEPAGE="http://gf2x.gforge.inria.fr/"
-SRC_URI="https://gitlab.inria.fr/gf2x/gf2x/-/archive/gf2x-1.3.0/gf2x-gf2x-1.3.0.tar.bz2 -> gf2x-gf2x-1.3.0.tar.bz2"
+DESCRIPTION=""
+HOMEPAGE=""
+SRC_URI="https://gitlab.inria.fr/gf2x/gf2x/-/archive/gf2x-1.3.0/gf2x-gf2x-1.3.0.tar.bz2 -> gf2x-1.3.0.tar.bz2"
 
 LICENSE="GPL-2"
 SLOT="0/1"
