@@ -27,7 +27,7 @@ https://crates.io/api/v1/crates/autocfg/1.5.2/download -> autocfg-1.5.2.crate
 https://crates.io/api/v1/crates/base64/0.22.1/download -> base64-0.22.1.crate
 https://crates.io/api/v1/crates/base64/0.23.1/download -> base64-0.23.1.crate
 https://crates.io/api/v1/crates/bitflags/1.3.2/download -> bitflags-1.3.2.crate
-https://crates.io/api/v1/crates/bitflags/2.13.2/download -> bitflags-2.13.2.crate
+https://crates.io/api/v1/crates/bitflags/2.13.3/download -> bitflags-2.13.3.crate
 https://crates.io/api/v1/crates/bitmaps/2.1.0/download -> bitmaps-2.1.0.crate
 https://crates.io/api/v1/crates/blake3/1.8.9/download -> blake3-1.8.9.crate
 https://crates.io/api/v1/crates/block-buffer/0.10.4/download -> block-buffer-0.10.4.crate
