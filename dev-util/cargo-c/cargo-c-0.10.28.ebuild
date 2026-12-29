@@ -264,7 +264,7 @@ https://crates.io/api/v1/crates/opener/0.8.5/download -> opener-0.8.5.crate
 https://crates.io/api/v1/crates/openssl/0.10.83/download -> openssl-0.10.83.crate
 https://crates.io/api/v1/crates/openssl-macros/0.1.2/download -> openssl-macros-0.1.2.crate
 https://crates.io/api/v1/crates/openssl-probe/0.1.6/download -> openssl-probe-0.1.6.crate
-https://crates.io/api/v1/crates/openssl-src/400.1.0+4.1.0/download -> openssl-src-400.1.0+4.1.0.crate
+https://crates.io/api/v1/crates/openssl-src/400.1.1+4.1.1/download -> openssl-src-400.1.1+4.1.1.crate
 https://crates.io/api/v1/crates/openssl-sys/0.9.119/download -> openssl-sys-0.9.119.crate
 https://crates.io/api/v1/crates/ordered-float/2.10.1/download -> ordered-float-2.10.1.crate
 https://crates.io/api/v1/crates/os_info/3.15.0/download -> os_info-3.15.0.crate
