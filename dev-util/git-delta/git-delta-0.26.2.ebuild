@@ -8,9 +8,10 @@ aho-corasick-1.1.2
 android_system_properties-0.1.5
 ansi_colours-1.2.2
 ansi_term-0.12.1
-anstream-0.6.20
+anstream-1.0.1
 anstyle-1.0.13
 anstyle-parse-0.2.7
+anstyle-parse-1.0.1
 anstyle-query-1.0.2
 anstyle-wincon-3.0.11
 anyhow-1.0.102
@@ -19,7 +20,8 @@ arboard-3.6.1
 atomic-0.6.1
 autocfg-1.1.0
 base64-0.22.1
-bat-0.26.1
+base64-0.23.1
+bat-0.27.0
 bincode-1.3.3
 bitflags-2.13.2
 block-buffer-0.12.1
@@ -28,15 +30,15 @@ bstr-1.9.0
 bumpalo-3.14.0
 bytemuck-1.14.0
 byteorder-lite-0.1.0
-bytesize-1.3.0
+bytesize-2.9.0
 cc-1.2.45
 cfg-if-1.0.0
 chrono-0.4.45
 chrono-humanize-0.2.3
-clap-4.5.60
-clap_builder-4.5.60
+clap-4.6.1
+clap_builder-4.6.0
 clap_complete-4.6.9
-clap_derive-4.5.55
+clap_derive-4.6.1
 clap_lex-1.0.0
 clipboard-win-5.4.1
 clircle-0.6.1
@@ -51,8 +53,9 @@ core-foundation-sys-0.8.6
 cpufeatures-0.3.1
 crc32fast-1.3.2
 crossbeam-channel-0.5.15
+crossbeam-deque-0.8.8
+crossbeam-epoch-0.9.21
 crossbeam-utils-0.8.21
-crossterm-0.27.0
 crossterm-0.29.0
 crossterm_winapi-0.9.1
 crypto-common-0.2.2
@@ -61,8 +64,8 @@ darling-0.21.3
 darling_core-0.21.3
 darling_macro-0.21.3
 delta-mdcat-0.1.2
-delta-tui-0.1.41
-deranged-0.3.11
+delta-tui-0.1.44
+deranged-0.5.9
 derive_more-2.1.1
 derive_more-impl-2.1.1
 diff-0.1.13
@@ -94,7 +97,6 @@ fnv-1.0.7
 foldhash-0.1.5
 foldhash-0.2.0
 form_urlencoded-1.2.2
-fsevent-sys-4.1.0
 futures-0.3.30
 futures-channel-0.3.30
 futures-core-0.3.30
@@ -110,12 +112,11 @@ gethostname-0.5.0
 gethostname-1.1.0
 getrandom-0.2.11
 gif-0.14.2
-git2-0.20.4
+git2-0.22.0
 glob-0.3.1
 globset-0.4.18
 grep-cli-0.1.12
 hashbrown-0.15.5
-hashbrown-0.16.1
 hashbrown-0.17.2
 hashlink-0.12.3
 heck-0.5.0
@@ -134,7 +135,7 @@ idna-1.1.0
 idna_adapter-1.2.2
 image-0.25.10
 image-webp-0.2.5
-indexmap-2.13.0
+indexmap-2.15.0
 inotify-0.11.5
 inotify-sys-0.1.8
 insta-1.39.0
@@ -148,7 +149,7 @@ kqueue-1.2.1
 kqueue-sys-1.1.2
 lazy_static-1.4.0
 libc-0.2.182
-libgit2-sys-0.18.8+1.9.7
+libgit2-sys-0.19.0+2.0.0
 libredox-0.1.10
 libsqlite3-sys-0.41.0
 libz-sys-1.1.12
@@ -162,22 +163,24 @@ log-0.4.34
 memchr-2.8.3
 mime-0.3.18
 miniz_oxide-0.8.9
-minus-5.6.1
-mio-0.8.11
+minus-5.8.0
 mio-1.0.3
 moxcms-0.8.1
 nix-0.27.1
 nom-8.0.0
-notify-8.2.0
+notify-8.2.2
 notify-types-2.1.0
 ntapi-0.4.1
 nu-ansi-term-0.50.3
-num-conv-0.1.0
+nucleo-0.5.0
+nucleo-matcher-0.3.1
+num-conv-0.2.2
 num-traits-0.2.17
 objc2-0.6.4
 objc2-app-kit-0.3.2
 objc2-core-foundation-0.3.2
 objc2-core-graphics-0.3.2
+objc2-core-services-0.3.2
 objc2-encode-4.1.0
 objc2-foundation-0.3.2
 objc2-io-kit-0.3.2
@@ -203,22 +206,24 @@ phf_shared-0.11.2
 pin-project-lite-0.2.14
 pin-utils-0.1.0
 pkg-config-0.3.28
-plist-1.7.0
+plist-1.10.5
 png-0.18.1
 potential_utf-0.1.6
 powerfmt-0.2.0
 pretty_assertions-1.4.1
 prettyplease-0.2.37
 proc-macro-crate-3.1.0
-proc-macro2-1.0.103
+proc-macro2-1.0.107
 pulldown-cmark-0.12.2
 pxfm-0.1.30
 quick-error-2.0.1
-quick-xml-0.32.0
 quick-xml-0.41.0
-quote-1.0.44
+quick-xml-0.42.0
+quote-1.0.47
 rand-0.8.5
 rand_core-0.6.4
+rayon-1.12.0
+rayon-core-1.13.0
 redox_syscall-0.1.57
 redox_syscall-0.5.18
 redox_users-0.5.2
@@ -227,7 +232,6 @@ regex-automata-0.4.14
 regex-syntax-0.8.10
 relative-path-1.9.3
 rgb-0.8.37
-rgi-0.1.3
 rsqlite-vfs-0.2.0
 rstest-0.21.0
 rstest_macros-0.21.0
@@ -245,12 +249,12 @@ serde_core-1.0.228
 serde_derive-1.0.228
 serde_json-1.0.151
 serde_spanned-0.6.9
-serde_spanned-1.0.4
+serde_spanned-1.1.3
 serde_with-3.17.0
 serde_with_macros-3.17.0
 serde_yaml-0.9.30
 sha2-0.11.1
-shell-words-1.1.0
+shell-words-1.1.1
 shlex-1.3.0
 signal-hook-0.3.18
 signal-hook-mio-0.2.5
@@ -270,7 +274,7 @@ strip-ansi-escapes-0.2.1
 strsim-0.11.1
 strum-0.26.3
 strum_macros-0.26.4
-syn-2.0.111
+syn-2.0.119
 syn-3.0.6
 synstructure-0.14.0
 syntect-5.3.0
@@ -289,20 +293,20 @@ thiserror-impl-1.0.56
 thiserror-impl-2.0.21
 thread-id-3.3.0
 thread_local-1.1.10
-time-0.3.36
-time-core-0.1.2
-time-macros-0.2.18
+time-0.3.55
+time-core-0.1.9
+time-macros-0.2.32
 tinystr-0.8.4
 tinyvec-1.13.3
 toml-0.8.23
-toml-0.9.12+spec-1.1.0
+toml-1.2.3+spec-1.1.0
 toml_datetime-0.6.11
-toml_datetime-0.7.5+spec-1.1.0
+toml_datetime-1.1.3+spec-1.1.0
 toml_edit-0.21.1
 toml_edit-0.22.27
-toml_parser-1.0.9+spec-1.1.0
+toml_parser-1.1.7+spec-1.1.0
 toml_write-0.1.2
-toml_writer-1.0.6+spec-1.1.0
+toml_writer-1.2.0+spec-1.1.0
 tracing-0.1.44
 tracing-attributes-0.1.31
 tracing-core-0.1.36
@@ -312,13 +316,13 @@ uncased-0.9.10
 unicase-2.10.0
 unicode-ident-1.0.12
 unicode-linebreak-0.1.5
-unicode-segmentation-1.12.0
+unicode-segmentation-1.14.0
 unicode-width-0.1.14
 unicode-width-0.2.2
 unsafe-libyaml-0.2.10
 url-2.5.8
 utf8_iter-1.0.4
-utf8parse-0.2.1
+utf8parse-0.2.2
 vcpkg-0.2.15
 version_check-0.9.5
 vte-0.14.1
@@ -400,6 +404,7 @@ windows_x86_64_msvc-0.52.6
 windows_x86_64_msvc-0.53.1
 winnow-0.5.40
 winnow-0.7.14
+winnow-1.0.5
 wl-clipboard-rs-0.9.4
 writeable-0.6.4
 x11rb-0.13.2
@@ -424,7 +429,7 @@ inherit bash-completion-r1 cargo
 
 DESCRIPTION="A syntax-highlighting pager for git"
 HOMEPAGE="https://github.com/dandavison/delta"
-SRC_URI="https://api.github.com/repos/dandavison/delta/tarball/0.25.0 -> delta-0.25.0.tar.gz
+SRC_URI="https://api.github.com/repos/dandavison/delta/tarball/0.26.2 -> delta-0.26.2.tar.gz
 	$(cargo_crate_uris ${CRATES})"
 
 LICENSE="0BSD Apache-2.0 Apache-2.0-with-LLVM-exceptions Boost-1.0 LGPL-3+ MIT Unlicense ZLIB"
