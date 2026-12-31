@@ -6,7 +6,7 @@ EAPI=7
 inherit eutils pax-utils xdg-utils
 
 DESCRIPTION="Git GUI client"
-SRC_URI="https://api.gitkraken.dev/releases/production/linux/x64/active/gitkraken-amd64.tar.gz -> gitkraken-amd64-12.8.tar.gz"
+SRC_URI="https://release.gitkraken.dev/gkd/production/normal/linux/x64/12.8.0/3NVblO54cND7lCxAgC3XzZvNiFt/gitkraken-amd64.tar.gz -> gitkraken-amd64-12.8.0.tar.gz"
 HOMEPAGE="https://www.gitkraken.com/"
 KEYWORDS="*"
 SLOT="0"
