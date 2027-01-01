@@ -18,7 +18,7 @@ https://crates.io/api/v1/crates/anstyle-parse/1.0.1/download -> anstyle-parse-1.
 https://crates.io/api/v1/crates/anstyle-progress/0.1.6/download -> anstyle-progress-0.1.6.crate
 https://crates.io/api/v1/crates/anstyle-query/1.1.6/download -> anstyle-query-1.1.6.crate
 https://crates.io/api/v1/crates/anstyle-wincon/3.0.12/download -> anstyle-wincon-3.0.12.crate
-https://crates.io/api/v1/crates/anyhow/1.0.105/download -> anyhow-1.0.105.crate
+https://crates.io/api/v1/crates/anyhow/1.0.106/download -> anyhow-1.0.106.crate
 https://crates.io/api/v1/crates/ar_archive_writer/0.5.5/download -> ar_archive_writer-0.5.5.crate
 https://crates.io/api/v1/crates/arc-swap/1.9.5/download -> arc-swap-1.9.5.crate
 https://crates.io/api/v1/crates/arrayvec/0.7.9/download -> arrayvec-0.7.9.crate
