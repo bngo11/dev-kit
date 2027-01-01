@@ -7,7 +7,7 @@ inherit cmake-utils flag-o-matic llvm
 
 DESCRIPTION="Bi-directional translator between SPIR-V and LLVM IR"
 HOMEPAGE="https://github.com/KhronosGroup/SPIRV-LLVM-Translator"
-SRC_URI="https://api.github.com/repos/KhronosGroup/SPIRV-LLVM-Translator/tarball/v22.1.9 -> spirv-llvm-translator-22.1.9.tar.gz"
+SRC_URI="https://api.github.com/repos/KhronosGroup/SPIRV-LLVM-Translator/tarball/v22.1.10 -> spirv-llvm-translator-22.1.10.tar.gz"
 
 LICENSE="UoI-NCSA"
 SLOT="$(ver_cut 1)"

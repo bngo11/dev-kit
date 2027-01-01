@@ -1,0 +1,12 @@
+BDEPEND=virtual/rust >=virtual/rust-1.37.0
+DEFINED_PHASES=compile configure install test unpack
+DESCRIPTION=Source code spell checker
+EAPI=7
+HOMEPAGE=https://github.com/crate-ci/typos
+IUSE=debug
+KEYWORDS=*
+LICENSE=Apache-2.0 Boost-1.0 BSD BSD-2 CC0-1.0 ISC LGPL-3+ MIT Apache-2.0 Unlicense ZLIB
+SLOT=0
+SRC_URI=https://github.com/crate-ci/typos/tarball/83ad6785b516791a8063232fa0d4d45a9a58dabb -> typos-1.54.0-83ad678.tar.gz https://direct.funtoo.org/5a/7a/76/5a7a76d6d3d9c05fbbb1bce4edc80338920bbe8cde9408a8321a72896845894b1fddd77bdf431e7a3352f8848425d7ddde451b2a6e5e8d03d976a5b33923a0f2 -> typos-1.54.0-funtoo-crates-bundle-e6beb31f451e07dc358ad3b93753d048539964fa2366dcfbea29f6c123a2890f41952e838db8cf8ebe9cc5240775a875eff3f571901e26090766660c927f97c0.tar.gz
+_eclasses_=cargo	a3e90d3e6ca8541d967cff212149cffc	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
+_md5_=35fc6b0692d01430adbeab74484dbf4e

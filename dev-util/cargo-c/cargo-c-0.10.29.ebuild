@@ -22,7 +22,7 @@ https://crates.io/api/v1/crates/anyhow/1.0.105/download -> anyhow-1.0.105.crate
 https://crates.io/api/v1/crates/ar_archive_writer/0.5.5/download -> ar_archive_writer-0.5.5.crate
 https://crates.io/api/v1/crates/arc-swap/1.9.5/download -> arc-swap-1.9.5.crate
 https://crates.io/api/v1/crates/arrayvec/0.7.9/download -> arrayvec-0.7.9.crate
-https://crates.io/api/v1/crates/async-trait/0.1.95/download -> async-trait-0.1.95.crate
+https://crates.io/api/v1/crates/async-trait/0.1.96/download -> async-trait-0.1.96.crate
 https://crates.io/api/v1/crates/autocfg/1.5.2/download -> autocfg-1.5.2.crate
 https://crates.io/api/v1/crates/base64/0.22.1/download -> base64-0.22.1.crate
 https://crates.io/api/v1/crates/base64/0.23.1/download -> base64-0.23.1.crate
@@ -334,8 +334,8 @@ https://crates.io/api/v1/crates/synstructure/0.14.0/download -> synstructure-0.1
 https://crates.io/api/v1/crates/tar/0.4.47/download -> tar-0.4.47.crate
 https://crates.io/api/v1/crates/tempfile/3.27.0/download -> tempfile-3.27.0.crate
 https://crates.io/api/v1/crates/terminal_size/0.4.4/download -> terminal_size-0.4.4.crate
-https://crates.io/api/v1/crates/thiserror/2.0.28/download -> thiserror-2.0.28.crate
-https://crates.io/api/v1/crates/thiserror-impl/2.0.28/download -> thiserror-impl-2.0.28.crate
+https://crates.io/api/v1/crates/thiserror/2.0.30/download -> thiserror-2.0.30.crate
+https://crates.io/api/v1/crates/thiserror-impl/2.0.30/download -> thiserror-impl-2.0.30.crate
 https://crates.io/api/v1/crates/thread_local/1.1.10/download -> thread_local-1.1.10.crate
 https://crates.io/api/v1/crates/time/0.3.55/download -> time-0.3.55.crate
 https://crates.io/api/v1/crates/time-core/0.1.9/download -> time-core-0.1.9.crate
