@@ -1,0 +1,16 @@
+BDEPEND=>=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=compile configure install prepare
+DEPEND=python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] >=dev-libs/popt-1.6 =sys-libs/slang-2* elibc_uclibc? ( sys-libs/ncurses:0= ) gpm? ( sys-libs/gpm ) tcl? ( >=dev-lang/tcl-8.5:0 )
+DESCRIPTION=Redhat's Newt windowing toolkit development files
+EAPI=7
+HOMEPAGE=https://pagure.io/newt
+IUSE=gpm nls tcl python_targets_python3_14 python_targets_python3_12
+KEYWORDS=*
+LICENSE=LGPL-2
+RDEPEND=python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] >=dev-libs/popt-1.6 =sys-libs/slang-2* elibc_uclibc? ( sys-libs/ncurses:0= ) gpm? ( sys-libs/gpm ) tcl? ( >=dev-lang/tcl-8.5:0 )
+REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 )
+RESTRICT=test
+SLOT=0
+SRC_URI=https://releases.pagure.org/newt/newt-0.52.21.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	libtool	f143db5a74ccd9ca28c1234deffede96	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=dbf18f95b8d425d574f0d216ed060e07

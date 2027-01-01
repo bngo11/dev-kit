@@ -1,0 +1,14 @@
+BDEPEND=>=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=configure install prepare
+DEPEND=sys-devel/bison sys-devel/flex oniguruma? ( dev-libs/oniguruma:=[static-libs?] )
+DESCRIPTION=A lightweight and flexible command-line JSON processor
+EAPI=7
+HOMEPAGE=https://stedolan.github.io/jq/
+IUSE=+oniguruma static-libs
+KEYWORDS=*
+LICENSE=MIT CC-BY-3.0
+RDEPEND=!static-libs? ( oniguruma? ( dev-libs/oniguruma[static-libs?] ) )
+SLOT=0
+SRC_URI=https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-1.8.2.tar.gz -> jq-1.8.2.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=7006bb659b741e18869dfe41dc48e284

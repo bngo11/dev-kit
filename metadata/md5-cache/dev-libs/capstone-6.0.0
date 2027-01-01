@@ -1,0 +1,16 @@
+BDEPEND=dev-util/ninja dev-util/cmake
+DEFINED_PHASES=compile configure install prepare test
+DEPEND=python? ( python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] ) python? ( dev-python/setuptools[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] )
+DESCRIPTION=disassembly/disassembler framework + bindings
+EAPI=7
+HOMEPAGE=http://www.capstone-engine.org/
+IUSE=python static-libs test python_targets_python3_14 python_targets_python3_12
+KEYWORDS=*
+LICENSE=BSD
+RDEPEND=python? ( python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] )
+REQUIRED_USE=python? ( || ( python_targets_python3_14 python_targets_python3_12 ) )
+RESTRICT=!test? ( test )
+SLOT=0/6
+SRC_URI=https://github.com/capstone-engine/capstone/tarball/6fb96b12925a33ddc36805702a524a890d2ba09b -> capstone-6.0.0-6fb96b1.tar.gz
+_eclasses_=cmake	842e41478578690cb4b035483e89a615	distutils-r1	6e1f768d946e16ef48112e370ef9d101	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	3c9ca3fcf7c239db0c2d770ade8609ad	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=4967af81a141a47ed3b336d0d027870e

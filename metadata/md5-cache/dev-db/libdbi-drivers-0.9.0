@@ -1,0 +1,16 @@
+BDEPEND=doc? ( app-text/openjade ) >=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=configure install prepare setup test
+DEPEND=>=dev-db/libdbi-0.9.0 firebird? ( dev-db/firebird ) mysql? ( dev-db/mysql-connector-c:= ) postgres? ( dev-db/postgresql:* ) sqlite? ( dev-db/sqlite:3 )
+DESCRIPTION=The libdbi-drivers project maintains drivers for libdbi
+EAPI=7
+HOMEPAGE=http://libdbi-drivers.sourceforge.net/
+IUSE=doc firebird mysql oci8 postgres +sqlite static-libs
+KEYWORDS=*
+LICENSE=LGPL-2.1+
+RDEPEND=>=dev-db/libdbi-0.9.0 firebird? ( dev-db/firebird ) mysql? ( dev-db/mysql-connector-c:= ) postgres? ( dev-db/postgresql:* ) sqlite? ( dev-db/sqlite:3 )
+REQUIRED_USE=|| ( mysql postgres sqlite firebird oci8 )
+RESTRICT=firebird? ( bindist )
+SLOT=0
+SRC_URI=https://sourceforge.net/projects/libdbi-drivers/files/libdbi-drivers/libdbi-drivers-0.9.0/libdbi-drivers-0.9.0.tar.gz -> libdbi-drivers-0.9.0.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=88b3d60bbbd291627ba6df69a8f9c04f
