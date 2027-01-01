@@ -10,5 +10,5 @@ RDEPEND=dev-util/debootstrap app-crypt/gnupg sys-fs/squashfs-tools dev-vcs/git n
 RESTRICT=strip
 SLOT=0
 SRC_URI=https://github.com/lxc/distrobuilder/tarball/dea1bd6135ed8fa032487e0f1cc317c2844b1d64 -> distrobuilder-3.4.0-dea1bd6.tar.gz https://direct.funtoo.org/c7/74/1b/c7741b4d00cea7da5a76ce1cb529b40c0f60f280dc89650cd4658e2cde85c08422676a5e8ce877adcf0996870afc504e0ed9e6ad3aa4d4aeb238fb6260c376d2 -> distrobuilder-3.4.0-funtoo-go-bundle-24056c17dc1602573019b09c902487f6c67c88dd6ff1464b7d5705c6480dc5baa4c53d067b6e3a93e38d9746031ea4b8a43ee181c60fc65edb39fc691a851eec.tar.gz
-_eclasses_=go-module	cb10a443c46556a15ed035d7a99128e8	linux-info	c90a203b1c14cfa77bd3e37a0e96c955	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	24921b57d6561d87cbef4916a296ada4	xdg-utils	14d00d009167652b1fa363e55effe213
+_eclasses_=go-module	0303dfeb858bd100de378d4a6ca775d9	linux-info	c90a203b1c14cfa77bd3e37a0e96c955	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
 _md5_=8def4b4ced96669e2f0f681ea6d9b6c3

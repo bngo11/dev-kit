@@ -11,5 +11,5 @@ RDEPEND=>=dev-libs/expat-2.1.0-r3[-mgorny(-)] >=dev-libs/glib-2.40:2[-mgorny(-)]
 RESTRICT=!test? ( test )
 SLOT=0
 SRC_URI=https://dbus.freedesktop.org/releases/dbus-glib/dbus-glib-0.114.tar.gz
-_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	bash-completion-r1	47a7402d95930413ce25ba8d857339bb	libtool	f143db5a74ccd9ca28c1234deffede96	multibuild	b2c915190b051f55a23b9354b9849847	multilib	d410501a125f99ffb560b0c523cd3d1e	multilib-build	dbed54cab0d2fac962c6342aeae40ef9	multilib-minimal	8bddda43703ba94d8341f4e247f97566	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	bash-completion-r1	69a79f8e32ae338dd3d724beb11cb964	libtool	f143db5a74ccd9ca28c1234deffede96	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multilib-build	f7a282df4f623e2f9ff89afcd451b74c	multilib-minimal	1c674e70d4a5a3380497c53c3f9184c6	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
 _md5_=a0c08aac66688a1ca7dce3d11a98dbb0

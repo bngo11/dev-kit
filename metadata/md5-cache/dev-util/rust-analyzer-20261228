@@ -8,5 +8,5 @@ KEYWORDS=*
 LICENSE=Apache-2.0 Boost-1.0 BSD BSD-2 CC0-1.0 ISC LGPL-3+ MIT Apache-2.0 Unlicense ZLIB
 SLOT=0
 SRC_URI=https://github.com/rust-lang/rust-analyzer/tarball/28ea28964d5e8630bceedf6edb1bc86b325add4a -> rust-analyzer-20261228-28ea289.tar.gz https://direct.funtoo.org/92/90/3a/92903a6ec8b6e3627a62bad063106af05d55b787cda451b7f115f3523385a435534a12b31453618db8b91e47ac69d194a260f785e8f261e35feba8f8a30d9af6 -> rust-analyzer-20261228-funtoo-crates-bundle-c0ae2eea68bc44b7328bb0b2a7fb9d5ae2d4b9100d98586963c6842b0f17cae6e1fa633214d320e7789a6432251adb76d2ae4a3b1d85319653d27ff166efcae0.tar.gz
-_eclasses_=cargo	a3e90d3e6ca8541d967cff212149cffc	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
+_eclasses_=cargo	efbabe860fd8ff237c72b2fe1c348f67	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
 _md5_=73e79f2a630ab17d1c020dc6ad93276f

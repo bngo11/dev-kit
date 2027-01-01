@@ -48,7 +48,7 @@ https://crates.io/api/v1/crates/cargo-util/0.3.0/download -> cargo-util-0.3.0.cr
 https://crates.io/api/v1/crates/cargo-util-schemas/0.16.0/download -> cargo-util-schemas-0.16.0.crate
 https://crates.io/api/v1/crates/cargo-util-terminal/0.1.4/download -> cargo-util-terminal-0.1.4.crate
 https://crates.io/api/v1/crates/cbindgen/0.29.4/download -> cbindgen-0.29.4.crate
-https://crates.io/api/v1/crates/cc/1.16.0/download -> cc-1.16.0.crate
+https://crates.io/api/v1/crates/cc/1.17.0/download -> cc-1.17.0.crate
 https://crates.io/api/v1/crates/cfg-if/1.0.5/download -> cfg-if-1.0.5.crate
 https://crates.io/api/v1/crates/cfg_aliases/0.2.2/download -> cfg_aliases-0.2.2.crate
 https://crates.io/api/v1/crates/chacha20/0.10.2/download -> chacha20-0.10.2.crate
@@ -99,7 +99,7 @@ https://crates.io/api/v1/crates/faster-hex/0.10.1/download -> faster-hex-0.10.1.
 https://crates.io/api/v1/crates/faster-hex/2.2.0/download -> faster-hex-2.2.0.crate
 https://crates.io/api/v1/crates/fastrand/2.5.0/download -> fastrand-2.5.0.crate
 https://crates.io/api/v1/crates/filetime/0.2.30/download -> filetime-0.2.30.crate
-https://crates.io/api/v1/crates/find-msvc-tools/0.1.18/download -> find-msvc-tools-0.1.18.crate
+https://crates.io/api/v1/crates/find-msvc-tools/0.1.19/download -> find-msvc-tools-0.1.19.crate
 https://crates.io/api/v1/crates/flate2/1.2.0/download -> flate2-1.2.0.crate
 https://crates.io/api/v1/crates/fnv/1.0.7/download -> fnv-1.0.7.crate
 https://crates.io/api/v1/crates/foldhash/0.2.0/download -> foldhash-0.2.0.crate
