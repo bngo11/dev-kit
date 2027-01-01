@@ -8,5 +8,5 @@ LICENSE=MIT
 RESTRICT=strip
 SLOT=0
 SRC_URI=https://github.com/boyter/scc/tarball/f9ab68bf05ec0d82a6129738aa2fcc148313e472 -> scc-4.1.0-f9ab68b.tar.gz https://direct.funtoo.org/2e/79/5d/2e795d8ab1d96be42dea9404241e96a7d3feb368ed9e2f58cdb3b43b414928c398d7f5d009d3e238179e8df4cd4410e3988f3e7dd7eafcc90477651b8d4dd9b4 -> scc-4.1.0-funtoo-go-bundle-5702bc2f3a5c7825d5b78644e9d6e6a28e71e507a3cb9bbba44ed2b82583bc3988bf9b57bbace0eef58e9b25b2953924aed115133e79fe881b6658782b5aed27.tar.gz
-_eclasses_=go-module	0303dfeb858bd100de378d4a6ca775d9	xdg-utils	91bb690f22373080fa695be019b7ef94
+_eclasses_=go-module	d23e483b85c0d975726610bb00937d7d	xdg-utils	91bb690f22373080fa695be019b7ef94
 _md5_=15df73960412c3f6390d0f9d51ec2421

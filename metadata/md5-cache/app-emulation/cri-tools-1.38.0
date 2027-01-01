@@ -9,5 +9,5 @@ LICENSE=Apache-2.0 BSD BSD-2 CC-BY-SA-4.0 ISC MIT MPL-2.0
 RESTRICT=strip test
 SLOT=0
 SRC_URI=https://github.com/kubernetes-sigs/cri-tools/tarball/18a7442f83bfb665f305770f4cefebb8de44abba -> cri-tools-1.38.0-18a7442.tar.gz https://direct.funtoo.org/2a/e8/76/2ae87642d6daffdac03d58648403de317b9cbff5356fd1f44c81617359fcddf5864a177a3c61e6c184f4b5bcebca42e8543be605fea93f940e10bd5a7bce1718 -> cri-tools-1.38.0-funtoo-go-bundle-d625a8ce1e5ab3f8ccae295cf279ad4f391a3b2d493a1ac5e7883b17a4be2d7df3b0163e27e16cbcb21172cb27fbaf334914073969c2e376bb08803ce1e072c1.tar.gz
-_eclasses_=bash-completion-r1	69a79f8e32ae338dd3d724beb11cb964	go-module	0303dfeb858bd100de378d4a6ca775d9	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
+_eclasses_=bash-completion-r1	69a79f8e32ae338dd3d724beb11cb964	go-module	d23e483b85c0d975726610bb00937d7d	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
 _md5_=90f1e0e9035be14cb5fafe68cbc3056d
