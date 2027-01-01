@@ -10,5 +10,5 @@ REQUIRED_USE=asm? ( || ( amd64 arm ) arm? ( experimental ) ) schnorr? ( extrakey
 RESTRICT=!test? ( test )
 SLOT=0/1
 SRC_URI=https://github.com/bitcoin-core/secp256k1/tarball/18f07c42218765cd46148d74d9fe575795f56dce -> secp256k1-0.8.0-18f07c4.tar.gz
-_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
 _md5_=c5d797ba31f726f8d1348c78c68b29c4

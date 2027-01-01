@@ -1,4 +1,4 @@
-BDEPEND=|| ( dev-lang/python:3.12 dev-lang/python:3.14 ) dev-util/ninja
+BDEPEND=|| ( dev-lang/python:3.8 dev-lang/python:3.9 dev-lang/python:3.7 dev-lang/python:3.10 dev-lang/python:3.12 dev-lang/python:3.14 ) dev-util/ninja
 DEFINED_PHASES=compile configure install setup
 DESCRIPTION=GN is a meta-build system that generates build files for Ninja
 EAPI=7
@@ -7,5 +7,5 @@ KEYWORDS=*
 LICENSE=BSD
 SLOT=0
 SRC_URI=https://direct.funtoo.org/c9/8a/23/c98a23360710d809d95ded28e09c91efc2e2a2ff878cdaf9f917e5316e0f4605839539770432e2100a04b621e31933a5698a9c189e3c933b444a5e498a6322f4 -> gn-0.2677.tar.xz
-_eclasses_=eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	3c9ca3fcf7c239db0c2d770ade8609ad	python-any-r1	535228020ecaff41cf3539a63513bf58	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_eclasses_=eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	e7575bc4a90349d76e72777013b2bbc2	python-any-r1	54a3178500786b0a7ede4a23b7f2a6ad	python-utils-r1	89d946015dea2829c7554116a61cae96	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
 _md5_=4e240d4bf95e674d2e7d1e449b48f4e4
