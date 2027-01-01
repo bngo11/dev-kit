@@ -1,16 +1,3 @@
-BDEPEND=python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] || ( ( dev-lang/python:3.12 doc? ( dev-python/sphinx[python_targets_python3_12(-),python_single_target_python3_12(+)] ) ) ( dev-lang/python:3.14 doc? ( dev-python/sphinx[python_targets_python3_14(-),python_single_target_python3_14(+)] ) ) )
-DEFINED_PHASES=configure install test
-DEPEND=boost? ( dev-libs/boost:= ) bzip2? ( >=app-arch/bzip2-1.0.5:= ) zlib? ( >=sys-libs/zlib-1.2.3:= ) lzma? ( app-arch/xz-utils:= ) python? ( python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] ) sqlite? ( dev-db/sqlite:3= )
-DESCRIPTION=C++ crypto library
-EAPI=7
-HOMEPAGE=https://botan.randombit.net/
-IUSE=boost bzip2 doc lzma python static-libs sqlite test tools zlib cpu_flags_arm_aes cpu_flags_arm_neon cpu_flags_ppc_altivec cpu_flags_x86_aes cpu_flags_x86_avx2 cpu_flags_x86_popcnt cpu_flags_x86_rdrand cpu_flags_x86_sha cpu_flags_x86_sse2 cpu_flags_x86_ssse3 cpu_flags_x86_sse4_1 cpu_flags_x86_sse4_2 python_targets_python3_14 python_targets_python3_12
-KEYWORDS=*
-LICENSE=BSD-2
-RDEPEND=boost? ( dev-libs/boost:= ) bzip2? ( >=app-arch/bzip2-1.0.5:= ) zlib? ( >=sys-libs/zlib-1.2.3:= ) lzma? ( app-arch/xz-utils:= ) python? ( python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] ) sqlite? ( dev-db/sqlite:3= )
-REQUIRED_USE=python? ( || ( python_targets_python3_14 python_targets_python3_12 ) )
-RESTRICT=!test? ( test )
-SLOT=2/2.19
-SRC_URI=https://github.com/randombit/botan/tarball/935055e839794a076d209c9e9a1e9cd2255aae01 -> botan-2.19.5-935055e.tar.gz
-_eclasses_=eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
-_md5_=aab2b85e60b0407e134ede21f5811f2f
+DEFINED_PHASES=-
+EAPI=0
+_md5_=d41d8cd98f00b204e9800998ecf8427e

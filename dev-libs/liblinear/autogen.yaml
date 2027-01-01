@@ -1,0 +1,9 @@
+liblinear_rule:
+  generator: github-1
+  packages:
+    - liblinear:
+        github:
+          user: cjlin1
+          repo: liblinear
+          query: tags
+          select: '^v\d+$'

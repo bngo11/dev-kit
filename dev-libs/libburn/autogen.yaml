@@ -1,0 +1,6 @@
+libburn_rule:
+  generator: gnu-1
+  packages:
+    - libburn:
+        base_url: https://files.libburnia-project.org/releases/
+        compression: gz

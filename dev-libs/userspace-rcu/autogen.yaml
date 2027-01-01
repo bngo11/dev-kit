@@ -1,0 +1,9 @@
+userspace_rcu_rule:
+  generator: github-1
+  packages:
+    - userspace-rcu:
+        github:
+          user: urcu
+          repo: userspace-rcu
+          query: tags
+          select: '^v\d+\.\d+\.\d+$'

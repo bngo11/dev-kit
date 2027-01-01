@@ -1,0 +1,9 @@
+libcdio_rule:
+  generator: github-1
+  packages:
+    - libcdio:
+        github:
+          user: libcdio
+          repo: libcdio
+          query: releases
+          tarball: libcdio-{version}.tar.bz2

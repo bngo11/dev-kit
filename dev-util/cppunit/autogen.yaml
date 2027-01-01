@@ -1,0 +1,6 @@
+cppunit_rule:
+  generator: gnu-1
+  packages:
+    - cppunit:
+        base_url: https://dev-www.libreoffice.org/src/
+        compression: gz

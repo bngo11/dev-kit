@@ -1,50 +1,35 @@
 # Distributed under the terms of the GNU General Public License v2
 
-EAPI=7
+EAPI=8
 
 inherit autotools
 
 DESCRIPTION="Userspace RCU (read-copy-update) library"
 HOMEPAGE="https://liburcu.org/"
-SRC_URI="https://lttng.org/files/urcu/userspace-rcu-0.15.7.tar.bz2 -> userspace-rcu-0.15.7.tar.bz2"
+SRC_URI="https://github.com/urcu/userspace-rcu/tarball/bbc6bc94901aebe6380e4e798858b995a8d3fd5d -> userspace-rcu-0.15.7-bbc6bc9.tar.gz"
 
 LICENSE="LGPL-2.1"
-SLOT="0/8" # subslot = soname version
+SLOT="0/8"
 KEYWORDS="*"
 IUSE="static-libs test"
 RESTRICT="!test? ( test )"
 
-#BDEPEND="test? ( sys-process/time )"
-
-#PATCHES=(
-#	"${FILESDIR}"/${PN}-0.13.1-tests-no-benchmark.patch
-#)
+post_src_unpack() {
+	if [ ! -d "${S}" ]; then
+		mv "${WORKDIR}"/urcu-* "${S}" || die
+	fi
+}
 
 src_prepare() {
 	default
-
-	# Needed for tests patch
-	# ... and refresh libtool (see https://github.com/gentoo/gentoo/pull/23973)
 	eautoreconf
 }
 
 src_configure() {
-	local myeconfargs=(
-		--enable-shared
-		$(use_enable static-libs static)
-	)
-
-	econf "${myeconfargs[@]}"
-}
-
-src_test() {
-	default
-
-	emake -C tests/regression regtest
+	econf 		--enable-shared 		$(use_enable static-libs static)
 }
 
 src_install() {
 	default
-
 	find "${ED}" -type f -name "*.la" -delete || die
 }

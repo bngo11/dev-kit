@@ -1,0 +1,9 @@
+ivykis_rule:
+  generator: github-1
+  packages:
+    - ivykis:
+        github:
+          user: buytenh
+          repo: ivykis
+          query: tags
+          select: '^v\d+\.\d+(\.\d+)?$'

@@ -1,0 +1,9 @@
+libsass_rule:
+  generator: github-1
+  packages:
+    - libsass:
+        github:
+          user: sass
+          repo: libsass
+          query: tags
+          select: '^3\.\d+\.\d+$'

@@ -1,0 +1,10 @@
+libsodium_rule:
+  generator: github-1
+  packages:
+    - libsodium:
+        github:
+          user: jedisct1
+          repo: libsodium
+          query: releases
+          tarball: libsodium-{version}.tar.gz
+          select: '^\d+\.\d+\.\d+-RELEASE$'

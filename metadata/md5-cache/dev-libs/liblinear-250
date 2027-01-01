@@ -1,0 +1,10 @@
+DEFINED_PHASES=compile install prepare
+DESCRIPTION=A Library for Large Linear Classification
+EAPI=8
+HOMEPAGE=https://www.csie.ntu.edu.tw/~cjlin/liblinear/ https://github.com/cjlin1/liblinear
+KEYWORDS=*
+LICENSE=BSD
+SLOT=0/6
+SRC_URI=https://github.com/cjlin1/liblinear/tarball/491c9f1188b97ba70847c70a68be363d186ddf9d -> liblinear-250-491c9f1.tar.gz
+_eclasses_=multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=0340659824d926ff743c96c4e66527bf
