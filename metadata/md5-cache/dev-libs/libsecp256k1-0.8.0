@@ -1,3 +1,14 @@
-DEFINED_PHASES=-
-EAPI=0
-_md5_=d41d8cd98f00b204e9800998ecf8427e
+BDEPEND=sys-devel/autoconf-archive virtual/pkgconfig valgrind? ( dev-util/valgrind ) >=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=configure install prepare
+DESCRIPTION=Optimized C library for EC operations on curve secp256k1
+EAPI=8
+HOMEPAGE=https://github.com/bitcoin-core/secp256k1
+IUSE=+asm +ecdh experimental +extrakeys lowmem +recovery +schnorr test valgrind
+KEYWORDS=*
+LICENSE=MIT
+REQUIRED_USE=asm? ( || ( amd64 arm ) arm? ( experimental ) ) schnorr? ( extrakeys )
+RESTRICT=!test? ( test )
+SLOT=0/1
+SRC_URI=https://github.com/bitcoin-core/secp256k1/tarball/18f07c42218765cd46148d74d9fe575795f56dce -> secp256k1-0.8.0-18f07c4.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	5d35e1ee93a7edfd2052fe07b8771b95	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=3bab6b10a8edecf4d356213b7b4dce12

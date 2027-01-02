@@ -122,7 +122,7 @@ https://crates.io/api/v1/crates/git2-curl/0.22.1/download -> git2-curl-0.22.1.cr
 https://crates.io/api/v1/crates/gix/0.90.0/download -> gix-0.90.0.crate
 https://crates.io/api/v1/crates/gix-actor/0.44.1/download -> gix-actor-0.44.1.crate
 https://crates.io/api/v1/crates/gix-attributes/0.37.1/download -> gix-attributes-0.37.1.crate
-https://crates.io/api/v1/crates/gix-bitmap/0.6.2/download -> gix-bitmap-0.6.2.crate
+https://crates.io/api/v1/crates/gix-bitmap/0.6.3/download -> gix-bitmap-0.6.3.crate
 https://crates.io/api/v1/crates/gix-chunk/0.10.3/download -> gix-chunk-0.10.3.crate
 https://crates.io/api/v1/crates/gix-command/0.12.2/download -> gix-command-0.12.2.crate
 https://crates.io/api/v1/crates/gix-commitgraph/0.42.0/download -> gix-commitgraph-0.42.0.crate
@@ -140,7 +140,7 @@ https://crates.io/api/v1/crates/gix-glob/0.29.1/download -> gix-glob-0.29.1.crat
 https://crates.io/api/v1/crates/gix-hash/0.28.1/download -> gix-hash-0.28.1.crate
 https://crates.io/api/v1/crates/gix-hashtable/0.18.1/download -> gix-hashtable-0.18.1.crate
 https://crates.io/api/v1/crates/gix-ignore/0.24.1/download -> gix-ignore-0.24.1.crate
-https://crates.io/api/v1/crates/gix-imara-diff/0.3.4/download -> gix-imara-diff-0.3.4.crate
+https://crates.io/api/v1/crates/gix-imara-diff/0.3.5/download -> gix-imara-diff-0.3.5.crate
 https://crates.io/api/v1/crates/gix-index/0.58.0/download -> gix-index-0.58.0.crate
 https://crates.io/api/v1/crates/gix-lock/26.0.1/download -> gix-lock-26.0.1.crate
 https://crates.io/api/v1/crates/gix-macros/0.2.3/download -> gix-macros-0.2.3.crate
@@ -334,8 +334,8 @@ https://crates.io/api/v1/crates/synstructure/0.14.0/download -> synstructure-0.1
 https://crates.io/api/v1/crates/tar/0.4.47/download -> tar-0.4.47.crate
 https://crates.io/api/v1/crates/tempfile/3.27.0/download -> tempfile-3.27.0.crate
 https://crates.io/api/v1/crates/terminal_size/0.4.4/download -> terminal_size-0.4.4.crate
-https://crates.io/api/v1/crates/thiserror/2.0.31/download -> thiserror-2.0.31.crate
-https://crates.io/api/v1/crates/thiserror-impl/2.0.31/download -> thiserror-impl-2.0.31.crate
+https://crates.io/api/v1/crates/thiserror/2.0.32/download -> thiserror-2.0.32.crate
+https://crates.io/api/v1/crates/thiserror-impl/2.0.32/download -> thiserror-impl-2.0.32.crate
 https://crates.io/api/v1/crates/thread_local/1.1.10/download -> thread_local-1.1.10.crate
 https://crates.io/api/v1/crates/time/0.3.55/download -> time-0.3.55.crate
 https://crates.io/api/v1/crates/time-core/0.1.9/download -> time-core-0.1.9.crate
