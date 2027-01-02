@@ -6,8 +6,8 @@ inherit cargo
 
 DESCRIPTION="Source code spell checker"
 HOMEPAGE="https://github.com/crate-ci/typos"
-SRC_URI="https://github.com/crate-ci/typos/tarball/83ad6785b516791a8063232fa0d4d45a9a58dabb -> typos-1.54.0-83ad678.tar.gz
-https://direct.funtoo.org/5a/7a/76/5a7a76d6d3d9c05fbbb1bce4edc80338920bbe8cde9408a8321a72896845894b1fddd77bdf431e7a3352f8848425d7ddde451b2a6e5e8d03d976a5b33923a0f2 -> typos-1.54.0-funtoo-crates-bundle-e6beb31f451e07dc358ad3b93753d048539964fa2366dcfbea29f6c123a2890f41952e838db8cf8ebe9cc5240775a875eff3f571901e26090766660c927f97c0.tar.gz"
+SRC_URI="https://github.com/crate-ci/typos/tarball/d54990fd889907c6ba191fbe393a529b46d8fd92 -> typos-1.54.1-d54990f.tar.gz
+https://direct.funtoo.org/50/57/0d/50570df4982b37e444dc1ec2c8cc7530867282d8daacd2142b61557f0efbab1ecf3f1d1f3e43b4612f150b0aba1d8bbed4ed720b871a4753ec01c7f604bcccc5 -> typos-1.54.1-funtoo-crates-bundle-7c4244c0d977bd3efc0b1c997a49de6bf044c4815c1406ada34cee4ea9874f12ec9d5c2f883c591142ad2b42c0f9878bdcc3efb38ba2b03b5d5bbd0b668b84e5.tar.gz"
 
 LICENSE="Apache-2.0 Boost-1.0 BSD BSD-2 CC0-1.0 ISC LGPL-3+ MIT Apache-2.0 Unlicense ZLIB"
 SLOT="0"
